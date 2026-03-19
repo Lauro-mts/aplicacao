@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --purple: #2D2A6E;
+  --violet: #6C63FF;
+  --bg: #FAFAFA;
+  --text: #111111;
+  --muted: #555566;
+  --border: #E2E2EA;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Outfit', sans-serif;
+  background: #1a1a2e;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
